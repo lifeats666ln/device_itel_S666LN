@@ -303,9 +303,6 @@ PRODUCT_PACKAGES += \
     libminijail:64 \
     libminijail.vendor:64
 
-PRODUCT_PACKAGES += \
-    android.hardware.cas@1.2-service-lazy
-
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/media,$(TARGET_COPY_OUT_VENDOR)/etc)
 

@@ -478,6 +478,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/libmtkperf_client \
     hardware/mediatek/libaedv \
     hardware/mediatek/libion_mtk \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/google/interfaces \
     hardware/google/pixel/pixelstats \
@@ -535,13 +536,16 @@ PRODUCT_PACKAGES += \
 # Wi-Fi
 $(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
 PRODUCT_PACKAGES += \
-    libwifi-hal-wrapper \
+    libwifi-hal-mediatek \
     wlan_assistant \
     android.hardware.wifi-service \
     wpa_supplicant \
     hostapd \
     libkeystore-wifi-hidl:64 \
     libkeystore-engine-wifi-hidl:64
+
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
     
 PRODUCT_PACKAGES += \
     android.hardware.tetheroffload.config@1.0.vendor \

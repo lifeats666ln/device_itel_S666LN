@@ -1589,3 +1589,4 @@ vendor/lib64/libtneclient.so
 
 # Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
+vendor/lib64/libwpa_client.so

@@ -1,0 +1,19 @@
+/*
+ * Copyright (C) 2026 The LineageOS Project
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+package vendor.mediatek.hardware.power@2.0;
+
+enum MtkPowerHint : uint32_t {
+};
+
+enum MtkPowerCmd : uint32_t {
+};
+
+enum MtkQueryCmd : uint32_t {
+};
+
+enum MtkActState : uint32_t {
+};

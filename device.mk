@@ -404,12 +404,14 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkpower@1.1.vendor
 
 PRODUCT_PACKAGES += \
-    android.hardware.power@1.3.vendor
+    android.hardware.power@1.3.vendor \
+    vendor.mediatek.hardware.power@2.0.vendor
 
 # Power | Dummy mtkperf lib
 PRODUCT_PACKAGES += \
     libmtkperf_client_vendor \
-    libmtkperf_client
+    libmtkperf_client \
+    libperfctl_vendor
 
 # Power configurations
 PRODUCT_COPY_FILES += \

@@ -511,7 +511,7 @@ PRODUCT_FS_COMPRESSION := 1
 PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed-profile
 
 # Vibrator
-$(call soong_config_set,mediatek_vibrator,supports_effects,true)
+$(call soong_config_set_bool,mediatek_vibrator,supports_effects,true)
 
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek.s666ln

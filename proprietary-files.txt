@@ -1314,11 +1314,6 @@ vendor/lib64/libvpu5.so
 vendor/bin/mt6660_calibration
 vendor/bin/rt5512_calibration
 vendor/etc/init/init.otg.rc
-vendor/lib/libimsg_log.so
-vendor/lib64/libdynamiclog.so
-vendor/lib64/libimsg_log.so
-vendor/lib64/libmmprofile.so
-vendor/lib64/libmtk_bsg.so
 
 # MMS
 vendor/bin/hw/vendor.mediatek.hardware.mms@1.6-service
